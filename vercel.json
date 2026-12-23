@@ -1,8 +1,5 @@
-{
-
     {
       "path": "/api/cron",
       "schedule": "*/30 * * * *"
     }
   
-}
